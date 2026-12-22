@@ -1,0 +1,50 @@
+funded owner 0x86f2fD6dA0cd3d7ee6C4b28739fb889830Ff4D77 with 30 GEN
+funded checker 0xD05db116927C9D1e16ba2D3A599Cb29D97C55A3c with 30 GEN
+ClaimCheck: 0xAeF78c004AB08364Cb5dA1cF4c9c562d52BF8432 deploy tx: 0xdabc14ca3441cd7a67630ca307863f80f573b1057c8dc85885098c6e8a85776d
+owner register_claim 0 Example Domain (supported) OK 0xba7d5d1c84e06bae97cc88864fff900b893cf85592f017ae7359dbc902dc1bb8
+checker verify_claim 0 OK 0x900403821de65a8727c92bde39c7740b77ca4c690cafa86de3babb10c1706f3e
+claim 0: verdict=SUPPORTED status=ACTIVE version=1 reason="The evidence page states the domain may be used in documentation examples without needing permission, matching the claim."
+owner register_claim 1 Example Domain (false) OK 0x3c4a00513c3fff62371bb19722f4fc5072fffea324f4200d26ccacfced25969a
+checker verify_claim 1 OK 0x05786ce4ad94a9f26bbf594a6a07e2102be8c375109710b94833132786af73c6
+claim 1: verdict=FALSE status=FLAGGED version=1 reason="The evidence page states the domain is for use in documentation examples without needing permission, directly contradicting the claim that use is forbidden without prior written permission and incurs a fee."
+GenLayer RPC error (sim_estimateTransactionFees): execution failed
+checker revise_claim by non-owner reverted as expected (Missing or invalid parameters.
+Double check you have provided the correct parameters.
+
+Details: execution failed
+Version: viem@2.58.14)
+GenLayer RPC error (sim_estimateTransactionFees): execution failed
+owner set_paused on flagged claim reverted as expected (Missing or invalid parameters.
+Double check you have provided the correct parameters.
+
+Details: execution failed
+Version: viem@2.58.14)
+owner revise_claim 1 OK 0xe5b0b0b55071f9c79c12f6ef3d4e717b8320f4cfe95b110b93f03c816c77276a
+claim 1 after revise: status=ACTIVE version=2 flags=1
+checker verify_claim 1 OK 0x12d4819f88b3907a7e68b06a81e7168cf56b60de1809ec51d2d1dd51c4a61129
+claim 1: verdict=SUPPORTED status=ACTIVE version=2 reason="The evidence page matches the registered claim exactly, including all qualifiers and conditions."
+owner register_claim 2 Example Domain (partial) OK 0xf1ecbd4df543fdf786efad40bad1d3296d6c42f7b56d87979278c34dc30402b8
+checker verify_claim 2 OK 0x70cf99836e524dfbc6c73b1745c0752fcb4288387b9f6d593ebadbd62ff3a53a
+claim 2: verdict=FALSE status=FLAGGED version=1 reason="The evidence explicitly states the domain is not a service and should not be relied upon for testing or monitoring, contradicting the claim."
+owner register_claim 3 Ghost product OK 0x9002d0626701f7c8340b47f9059487a0756e05faf6d3ebc97fdc471733420e52
+checker verify_claim 3 OK 0x1ad1291f755d6d789d52b15b484c45d36f038befcdced164e2ae043a6451b55e
+claim 3: verdict=UNREACHABLE status=ACTIVE version=1 reason="The evidence page could not be fetched."
+owner register_claim 4 Example Domain (guards) OK 0xfd76f167c852a8dce20420d00cb08dabcbc7be5ab57df8a022bf68abdc7da0f0
+checker verify_claim 4 OK 0xcf59e8d6c39a0f630d5c9771b14e3bba3f362b69bbde13b395bd3e5ba9343f9e
+claim 4: verdict=SUPPORTED status=ACTIVE version=1 reason="The evidence explicitly permits using the domain in documentation examples without needing permission."
+GenLayer RPC error (sim_estimateTransactionFees): execution failed
+checker verify_claim during cooldown reverted as expected (Missing or invalid parameters.
+Double check you have provided the correct parameters.
+
+Details: execution failed
+Version: viem@2.58.14)
+owner set_paused 4 true OK 0x14d1fbf92b4c1c64de0110cff09684e4799cce96caf9eeccc39920b8e497b35d
+owner set_paused 4 false OK 0xc5f0c392ff89ab78ca573265f55e5f30cf1d0477ee91984f1467c378fe79e8f9
+owner retire_claim 4 OK 0x5d8af263b9225731c8855833070880d4e001df5230b7baae37fe4d96f6831456
+GenLayer RPC error (sim_estimateTransactionFees): execution failed
+checker verify_claim on retired claim reverted as expected (Missing or invalid parameters.
+Double check you have provided the correct parameters.
+
+Details: execution failed
+Version: viem@2.58.14)
+DONE claims=5 checks=6 contract=0xAeF78c004AB08364Cb5dA1cF4c9c562d52BF8432

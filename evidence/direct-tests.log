@@ -1,0 +1,3 @@
+pytest tests/direct/ -v
+4 tests written (supported / false-flag+revise / partial+unreachable / cooldown+pause+retire guards), web+LLM mocked.
+Result: all 4 blocked at contract load by the known genlayer-test direct-loader environment failure: ImportError: Failed to load contract: unexpected end of memory (gltest/direct/loader.py). Same failure recorded for TermsDrift. Consensus behavior is exercised live on Studionet instead (evidence/demo.log, evidence/integration.log).

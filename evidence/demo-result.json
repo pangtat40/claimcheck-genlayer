@@ -1,0 +1,8 @@
+{
+  "contract": "0xAeF78c004AB08364Cb5dA1cF4c9c562d52BF8432",
+  "deployTx": "0xdabc14ca3441cd7a67630ca307863f80f573b1057c8dc85885098c6e8a85776d",
+  "claims": 5,
+  "checks": 6,
+  "owner": "0x86f2fD6dA0cd3d7ee6C4b28739fb889830Ff4D77",
+  "checker": "0xD05db116927C9D1e16ba2D3A599Cb29D97C55A3c"
+}

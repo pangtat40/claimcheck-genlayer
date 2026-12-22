@@ -1,0 +1,1 @@
+{"dependencies":{"genlayer-js":"^2.2.1"},"description":"ClaimCheck — product-listing claim checker judged by GenLayer validator consensus","license":"MIT","name":"claimcheck-genlayer","scripts":{"demo":"node scripts/demo.mjs","test:integration":"node tests/integration/test_studionet.mjs"},"type":"module","version":"1.0.0"}
